@@ -30,7 +30,7 @@
   "homepage": "https://github.com/koding/koding#readme",
   "devDependencies": {
     "coffee-script": "^1.12.4",
-    "electron": "^1.6.2",
+    "electron": "^41.2.0",
     "electron-packager": "^8.6.0"
   }
 }
